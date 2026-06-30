@@ -6,7 +6,7 @@ A Codex skill for Feynman-style industry exploration. It helps users quickly und
 
 费曼式行业研究 Codex 技能：通过探索路线图、熟悉案例、可视化行业地图、身份视角分析和结构化交付物，帮助用户快速理解一个陌生行业。
 
-> Skill name: `$industry-explorer-card`
+> Skill name: `$feynman-industry-explorer`
 
 ---
 
