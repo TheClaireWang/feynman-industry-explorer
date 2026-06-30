@@ -1,0 +1,4 @@
+interface:
+  display_name: "Industry Explorer Card"
+  short_description: "Guided visual industry understanding cards"
+  default_prompt: "Use $industry-explorer-card to help me understand the storage chip industry from an investment research perspective."
